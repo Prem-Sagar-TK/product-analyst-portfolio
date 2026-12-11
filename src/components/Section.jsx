@@ -7,7 +7,7 @@ export default function Section({ id, index, eyebrow, title, intro, children, cl
     <section id={id} className={`section ${className}`.trim()}>
       <Reveal className="section__side">
         <p className="eyebrow">
-          {index} — {eyebrow}
+          {index} / {eyebrow}
         </p>
         {title && <h2 className="display">{title}</h2>}
         {intro && <p className="section__intro">{intro}</p>}

@@ -22,9 +22,9 @@ export default function Contact() {
       <div>
         <p className="eyebrow">Contact</p>
         <h2 className="contact__title">Building something early? I'd like to help.</h2>
-        <p className="contact__text">The quickest way to reach me is email. I reply within a day.</p>
+        <p className="contact__text">Email is the fastest way to reach me.</p>
         <button className="contact__copy" onClick={copyEmail}>
-          {copied ? 'Copied to clipboard ✓' : 'Copy email address'}
+          {copied ? 'Copied' : 'Copy email address'}
         </button>
       </div>
 

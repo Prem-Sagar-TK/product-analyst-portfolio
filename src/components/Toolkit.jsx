@@ -5,7 +5,7 @@ import './Toolkit.css';
 
 export default function Toolkit() {
   return (
-    <Section id="toolkit" index="04" eyebrow="Toolkit" title="What I work with.">
+    <Section id="toolkit" index="04" eyebrow="Toolkit" title="Tools I use">
       <div className="toolkit">
         {toolkit.map(([group, items], i) => (
           <Reveal key={group} className="toolkit__card card" delay={(i % 3) * 60}>

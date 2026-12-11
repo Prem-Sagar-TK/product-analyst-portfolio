@@ -8,10 +8,10 @@ export default function Work() {
   return (
     <section id="work" className="work">
       <div className="work__head">
-        <Reveal as="p" className="eyebrow">02 — Selected work</Reveal>
+        <Reveal as="p" className="eyebrow">02 / Projects</Reveal>
         <Reveal>
-          <h2 className="display">Products I've scoped, measured and built.</h2>
-          <p className="work__intro">Each one started with a question about users or risk, and ended with a number.</p>
+          <h2 className="display">Selected projects</h2>
+          <p className="work__intro">Five things I built, each written up as the problem, the decision I made, and what happened.</p>
         </Reveal>
       </div>
 

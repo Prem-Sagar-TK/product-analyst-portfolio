@@ -9,8 +9,8 @@ export default function Experience() {
       id="experience"
       index="01"
       eyebrow="Experience"
-      title="From user calls to shipped fixes."
-      intro="I own the loop end to end: hear the problem, size it, build it, measure it."
+      title="Jnana Setu"
+      intro="I turn the founders' ideas into specs and screens, then build them myself."
     >
       <Reveal className="exp card">
         <div className="exp__head">

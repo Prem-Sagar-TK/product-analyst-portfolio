@@ -33,9 +33,9 @@
 .hero__title {
   font-family: var(--font-serif);
   font-weight: 400;
-  font-size: clamp(52px, 7.4vw, 108px);
-  line-height: 0.95;
-  letter-spacing: -0.025em;
+  font-size: clamp(46px, 6.2vw, 92px);
+  line-height: 1;
+  letter-spacing: -0.03em;
 }
 .hero__title em {
   color: var(--muted);

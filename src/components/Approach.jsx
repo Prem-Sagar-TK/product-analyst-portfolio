@@ -5,7 +5,7 @@ import './Approach.css';
 
 export default function Approach() {
   return (
-    <Section id="approach" index="03" eyebrow="Approach" title="How I work.">
+    <Section id="approach" index="03" eyebrow="Approach" title="How I work">
       <div className="principles">
         {principles.map(([title, text], i) => (
           <Reveal key={title} className="principle" delay={i * 80}>

@@ -73,9 +73,9 @@ svg {
 .display {
   font-family: var(--font-serif);
   font-weight: 400;
-  font-size: clamp(32px, 3.2vw, 44px);
-  line-height: 1.08;
-  letter-spacing: -0.015em;
+  font-size: clamp(30px, 3vw, 40px);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
 }
 
 .card {

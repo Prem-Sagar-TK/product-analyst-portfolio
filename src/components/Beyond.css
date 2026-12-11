@@ -24,8 +24,48 @@
   color: var(--muted);
 }
 
+.beyond__stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  margin-bottom: 20px;
+  border-radius: var(--radius-md);
+}
+.beyond__stats > div {
+  padding: 24px 26px;
+}
+.beyond__stats > div + div {
+  border-left: 1px solid var(--line);
+}
+.beyond__stats b {
+  display: block;
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: clamp(30px, 2.8vw, 40px);
+  line-height: 1;
+  letter-spacing: -0.02em;
+}
+.beyond__stats span {
+  display: block;
+  margin-top: 10px;
+  font-size: 13.5px;
+  line-height: 1.4;
+  color: var(--muted);
+}
+
 @media (max-width: 720px) {
   .beyond {
     grid-template-columns: 1fr;
+  }
+  .beyond__stats {
+    grid-template-columns: 1fr 1fr;
+  }
+  .beyond__stats > div {
+    padding: 20px;
+  }
+  .beyond__stats > div:nth-child(3) {
+    border-left: 0;
+  }
+  .beyond__stats > div:nth-child(n + 3) {
+    border-top: 1px solid var(--line);
   }
 }

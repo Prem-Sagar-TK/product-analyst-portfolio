@@ -32,7 +32,7 @@
 .case__question {
   font-family: var(--font-serif);
   font-style: italic;
-  font-size: 24px;
+  font-size: 22px;
   color: #4a4740;
   margin: 8px 0 24px;
   line-height: 1.22;
@@ -109,9 +109,29 @@
   }
 }
 
+.case__more {
+  display: none;
+}
+
 @media (max-width: 720px) {
   .case {
     padding: 26px 20px;
+  }
+  .case:not(.is-open) .case__points > div:nth-child(n + 2) {
+    display: none;
+  }
+  .case__more {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 16px;
+    padding: 9px 14px;
+    font: 500 14px var(--font-sans);
+    color: var(--accent);
+    background: var(--accent-soft);
+    border: 0;
+    border-radius: var(--radius-sm);
+    cursor: pointer;
   }
   .case__title {
     font-size: 22px;
