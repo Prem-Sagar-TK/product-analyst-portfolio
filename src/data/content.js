@@ -143,8 +143,8 @@ export const beyond = [
 ];
 
 export const navLinks = [
-  ['work', 'Work'],
   ['experience', 'Experience'],
+  ['work', 'Work'],
   ['approach', 'Approach'],
   ['toolkit', 'Toolkit'],
 ];
