@@ -1,0 +1,11 @@
+.footer {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 32px;
+  padding-bottom: 48px;
+  font-size: 13.5px;
+  color: var(--faint);
+}
+.footer__top:hover {
+  color: var(--ink);
+}

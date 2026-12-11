@@ -1,0 +1,122 @@
+.case {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.3fr);
+  gap: 48px;
+  padding: 40px;
+  margin-bottom: 20px;
+  transition: border-color 0.2s, box-shadow 0.2s, opacity 0.6s var(--ease), transform 0.6s var(--ease);
+}
+.case:hover {
+  border-color: #d9d5cc;
+  box-shadow: var(--shadow-card);
+}
+
+.case__summary {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.case__kicker {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--faint);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.case__title {
+  font-size: 26px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  margin-top: 10px;
+}
+.case__question {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 24px;
+  color: #4a4740;
+  margin: 8px 0 24px;
+  line-height: 1.22;
+}
+
+.case__footer {
+  margin-top: auto;
+  padding-top: 28px;
+  width: 100%;
+}
+.case__tags {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 18px;
+}
+.case__tags .chip {
+  font-size: 12.5px;
+  color: var(--muted);
+}
+.case__links {
+  display: flex;
+  gap: 20px;
+  font-size: 14px;
+  font-weight: 500;
+}
+.case__links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--accent);
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.15s;
+}
+.case__links a:hover {
+  border-color: var(--accent);
+}
+
+.case__points {
+  display: grid;
+  gap: 22px;
+  align-content: start;
+}
+.case__points > div {
+  border-left: 2px solid var(--line);
+  padding-left: 20px;
+  transition: border-color 0.2s;
+}
+.case:hover .case__points > div {
+  border-color: var(--line-strong);
+}
+.case__points dt {
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--faint);
+  margin-bottom: 4px;
+}
+.case__points dd {
+  color: var(--body);
+  font-size: 15.5px;
+}
+.case__points b {
+  font-weight: 600;
+  color: var(--ink);
+}
+
+@media (max-width: 1080px) {
+  .case {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+}
+
+@media (max-width: 720px) {
+  .case {
+    padding: 26px 20px;
+  }
+  .case__title {
+    font-size: 22px;
+  }
+  .case__question {
+    font-size: 21px;
+  }
+}

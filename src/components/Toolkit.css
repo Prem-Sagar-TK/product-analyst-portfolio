@@ -1,0 +1,33 @@
+.toolkit {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.toolkit__card {
+  padding: 26px;
+  border-radius: var(--radius-md);
+}
+.toolkit__card h3 {
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 14px;
+}
+.toolkit__card ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+@media (max-width: 1080px) and (min-width: 721px) {
+  .toolkit {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 720px) {
+  .toolkit {
+    grid-template-columns: 1fr;
+  }
+}

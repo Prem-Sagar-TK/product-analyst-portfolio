@@ -1,0 +1,31 @@
+:root {
+  /* colour */
+  --bg: #fbfaf7;
+  --surface: #ffffff;
+  --surface-soft: #f3f1ec;
+  --ink: #141414;
+  --body: #3a3833;
+  --muted: #6b6862;
+  --faint: #9a968e;
+  --line: #e8e5de;
+  --line-strong: #d6d2c9;
+  --accent: #1f5c4a;
+  --accent-soft: #e7f0ec;
+
+  /* type */
+  --font-serif: 'Instrument Serif', Georgia, serif;
+  --font-sans: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+  /* layout */
+  --container: 1280px;
+  --gutter: clamp(20px, 4vw, 56px);
+  --nav-h: 68px;
+  --radius-lg: 18px;
+  --radius-md: 14px;
+  --radius-sm: 8px;
+
+  /* motion */
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --shadow-card: 0 18px 44px -28px rgba(0, 0, 0, 0.22);
+}

@@ -1,0 +1,31 @@
+.beyond {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.beyond__item {
+  padding: 24px 26px;
+  border-radius: var(--radius-md);
+}
+.beyond__when {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--faint);
+}
+.beyond__item h3 {
+  font-size: 16.5px;
+  font-weight: 600;
+  margin: 6px 0;
+  line-height: 1.35;
+}
+.beyond__item p {
+  font-size: 14.5px;
+  color: var(--muted);
+}
+
+@media (max-width: 720px) {
+  .beyond {
+    grid-template-columns: 1fr;
+  }
+}
